@@ -1,0 +1,27 @@
+{
+  "name": "ワークシートワク｜ワークシートの枠",
+  "short_name": "ワークシートワク",
+  "description": "見出し・名前欄、めあて、罫線、方眼、ドット、吹き出し、表、原稿用紙、英語の4線、ふりかえりの段階などを、上から積み重ねるだけでワークシートの枠ができます。横に2つ並べる、A4縦横、ページあふれの自動改ページ、ひな形、何枚でも保存。",
+  "id": "/worksheet-waku/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0f766e",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
